@@ -1,0 +1,91 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#fff;
+  color:#000;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo{
+  color:#6c63ff;
+}
+
+nav a{
+  margin:0 10px;
+  text-decoration:none;
+  color:#333;
+}
+
+.btn{
+  background:#6c63ff;
+  color:#fff;
+  border:none;
+  padding:10px 20px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px;
+}
+
+.hero img{
+  width:180px;
+}
+
+.hero-center{
+  text-align:center;
+  max-width:420px;
+}
+
+.about{
+  display:flex;
+  gap:40px;
+  padding:80px 10%;
+  background:#fafafa;
+}
+
+.about-img img{
+  width:400px;
+  border-radius:20px;
+}
+
+.hobbies{
+  padding:60px;
+  text-align:center;
+}
+
+.hobby-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+.hobby-card{
+  background:#fff;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.hobby-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:15px 15px 0 0;
+}
